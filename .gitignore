@@ -1,0 +1,43 @@
+# --- macOS ---
+.DS_Store
+._*
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# --- Jupyter / notebooks ---
+.ipynb_checkpoints/
+
+# --- Secrets & credentials ---
+.env
+.env.*
+.databrickscfg
+.streamlit/secrets.toml
+app/.streamlit/secrets.toml
+
+# --- Databricks CLI / bundles (local state) ---
+.databricks/
+
+# --- Local data & model caches (real data lives in the UC volume) ---
+data/
+/out/
+cursor.txt
+run_*.json
+*.parquet
+*.jsonl
+*.json.gz
+*.zst
+_checkpoints/
+hf/
+.cache/
+
+# --- Editors ---
+.vscode/
+.idea/
+*.swp

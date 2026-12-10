@@ -1,0 +1,6 @@
+streamlit>=1.50
+databricks-sql-connector>=3.4
+databricks-sdk
+pandas
+pyarrow
+altair>=5
